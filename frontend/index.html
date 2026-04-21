@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App - TP5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Todo App</h1>
+
+    <form id="todo-form" class="todo-form">
+      <input id="title" type="text" placeholder="Nouvelle tache" required />
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <p id="message" class="message" aria-live="polite"></p>
+    <p id="counter" class="counter" aria-live="polite"></p>
+    <ul id="todo-list" class="todo-list"></ul>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
